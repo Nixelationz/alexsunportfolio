@@ -3,8 +3,8 @@ import secondArtworkUrl from '../About_Me_2.png?url'
 
 // Replace null values when the corresponding profile details and assets are ready.
 export const profile = {
-  role: null as string | null,
-  university: null as string | null,
+  role: 'Senior' as string | null,
+  university: 'Mira Costa High School' as string | null,
   resumeUrl: '/A.%20Sun.pdf' as string | null,
   artworkUrl: firstArtworkUrl,
   alternateArtworkUrl: secondArtworkUrl,
@@ -52,5 +52,19 @@ export const projects = [
     imageCaptionUrl: null as string | null,
     wip: true,
     url: 'https://pangram.alexsun.xyz/',
+  },
+  {
+    title: 'Perfect Power Gaps',
+    date: '2026-11-15',
+    dateLabel: 'Nov 15, 2026',
+    description: 'A math project exploring gaps between consecutive distinct perfect powers.',
+    art: 'math-art',
+    imageUrl: null as string | null,
+    imageAlt: null as string | null,
+    imageCaption: null as string | null,
+    imageCaptionLink: null as string | null,
+    imageCaptionUrl: null as string | null,
+    wip: false,
+    url: 'https://github.com/Nixelationz/alexsunportfolio/tree/master/projects/perfect_power_gaps',
   },
 ]

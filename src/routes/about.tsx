@@ -12,15 +12,24 @@ function About() {
     <h1 className="sr-only">About Alexander Sun</h1>
     <section className="bio-section" aria-label="Introduction">
       <Artwork />
-      <div className="speech-panel">
-        <p>My name is <strong>Alexander Sun</strong>.</p>
-        <p>I am currently a <span className="blank-detail">{profile.role || '[role]'}</span> at <span className="blank-detail">{profile.university || '[university]'}</span> and I am based in the <strong>Los Angeles area</strong>!</p>
+      <div className="intro-bubbles">
+        <div className="speech-panel">
+          <p>My name is <strong>Alexander Sun</strong>.</p>
+        </div>
+        <div className="speech-panel">
+          <p>I am based in the <strong>Los Angeles area</strong>!</p>
+        </div>
+        <div className="speech-panel">
+          <p>I am currently a <span className="blank-detail">{profile.role || '[role]'}</span> at <a className="blank-detail" href="https://www.mbusd.org/o/mchs" target="_blank" rel="noopener noreferrer">{profile.university || '[university]'}</a>.</p>
+          <p className="class-year">(Class of <strong>2027</strong>)</p>
+        </div>
       </div>
     </section>
     <section className="bio-section reverse" aria-label="Interests">
       <Artwork variant="alternate" />
       <div className="speech-panel">
         <p>I am interested in <strong>Roblox</strong>, <strong>computers</strong>, <strong>data science</strong>, <strong>AI</strong>, and <strong>mathematics</strong>!</p>
+        <p>I plan on majoring in <strong>Data Science</strong> (<strong>DS</strong>).</p>
         <p>I hope I can get a job in the tech industry!</p>
       </div>
     </section>

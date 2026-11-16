@@ -10,7 +10,7 @@ export function ProjectList() {
         {project.imageCaption} (<a href={project.imageCaptionUrl} target="_blank" rel="noreferrer">{project.imageCaptionLink}</a>)
       </figcaption>}
     </figure> : <div className={'project-placeholder ' + project.art} role="img" aria-label={'Screenshot placeholder for ' + project.title}>
-      {project.art === 'tower-art' ? <div className="tower-blocks" aria-hidden="true">{Array.from({ length: 7 }, (_, i) => <span key={i} style={{ height: (45 + i * 19) + 'px' }} />)}</div> : <div className="pangram-letters" aria-hidden="true"><span>A</span><span>a</span><span>Z</span></div>}
+      {project.art === 'tower-art' ? <div className="tower-blocks" aria-hidden="true">{Array.from({ length: 7 }, (_, i) => <span key={i} style={{ height: (45 + i * 19) + 'px' }} />)}</div> : project.art === 'math-art' ? <div className="math-formula" aria-hidden="true"><span>a<sup>b</sup> − c<sup>d</sup></span></div> : <div className="pangram-letters" aria-hidden="true"><span>A</span><span>a</span><span>Z</span></div>}
       <span className="artwork-caption">SCREENSHOT COMING SOON</span>
     </div>}
     <h2>{project.url ? <a href={project.url} target="_blank" rel="noreferrer">{project.title}</a> : project.title}</h2><p className="project-date">Started <time dateTime={project.date}>{project.dateLabel}</time></p>

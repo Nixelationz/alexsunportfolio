@@ -54,7 +54,7 @@ function About() {
           <a href="https://www.roblox.com/games/8562822414/Eternal-Towers-of-Hell" target="_blank" rel="noopener noreferrer">
             <img src={eternalTowersImage} alt="Eternal Towers of Hell on Roblox" />
           </a>
-          <figcaption><strong>Eternal Towers of Hell</strong><span>By ObrenTube</span></figcaption>
+          <figcaption><strong>Eternal Towers of Hell</strong><span>By aetrnalis</span></figcaption>
         </figure>
         <figure className="favorite-game">
           <a href="https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator" target="_blank" rel="noopener noreferrer">

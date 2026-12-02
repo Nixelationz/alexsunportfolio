@@ -1,6 +1,9 @@
 import { createFileRoute } from '@tanstack/react-router'
 import Artwork from '../components/Artwork'
 import { profile } from '../content'
+import reverseBridgeImage from '../../Roblox Games/RB.webp?url'
+import eternalTowersImage from '../../Roblox Games/EToH.webp?url'
+import beeSwarmImage from '../../Roblox Games/BSS.webp?url'
 
 export const Route = createFileRoute('/about')({
   component: About,
@@ -33,13 +36,33 @@ function About() {
         <p>I hope I can get a job in the tech industry!</p>
       </div>
     </section>
-    <section className="history-section" aria-labelledby="history-title">
-      <div className="history-heading"><h2 id="history-title">MY ROBLOX STORY</h2><span>2017 — 2026</span></div>
-      {profile.historyArtworkUrl ? <img className="history-supplied" src={profile.historyArtworkUrl} alt="My yearly Roblox avatars fighting, 2017 to 2026" /> : <div className="history-artwork" role="img" aria-label="Placeholder for yearly Roblox avatars fighting, 2017 to 2026">
-        <div className="avatar-years" aria-hidden="true">{['2017', '2019', '2022', '2024', '2026'].map((year, i) => <div className="year-avatar" key={year} style={{ '--avatar-color': ['#00bde8', '#597aff', '#ce8df5', '#54dbbe', '#1414ff'][i] } as React.CSSProperties}><div className="block-avatar"><i /><b /><span /><em /></div><small>{year}</small></div>)}</div>
-        <span className="artwork-caption">YEARLY AVATAR ARTWORK COMING SOON</span>
-      </div>}
-      <div className="speech-panel history-copy"><p>I have been playing Roblox since <strong>April 29th, 2017</strong> (as a guest) and created my account on <strong>August 3rd, 2017</strong>.</p></div>
+    <section className="roblox-section" aria-label="Roblox games">
+      <div className="speech-panel roblox-statement">
+        <p>I mainly play <strong>OBBY GAMES</strong> on <strong>ROBLOX</strong>, as I love <strong>PRACTICING</strong> my <strong>SKILLS</strong> and they also are an amazing source for me to <strong>COLLECT MY STATS</strong>. I HAVE BEEN PLAYING <strong>ROBLOX</strong> SINCE <strong>2017</strong>!</p>
+      </div>
+    </section>
+    <section className="favorite-games" aria-labelledby="favorite-games-title">
+      <h2 id="favorite-games-title">My Favorite Roblox Games</h2>
+      <div className="favorite-game-grid">
+        <figure className="favorite-game">
+          <a href="https://www.roblox.com/games/6880144721/Reverse-Bridge" target="_blank" rel="noopener noreferrer">
+            <img src={reverseBridgeImage} alt="Reverse Bridge on Roblox" />
+          </a>
+          <figcaption><strong>Reverse Bridge</strong><span>By FutileEndeavors</span></figcaption>
+        </figure>
+        <figure className="favorite-game">
+          <a href="https://www.roblox.com/games/8562822414/Eternal-Towers-of-Hell" target="_blank" rel="noopener noreferrer">
+            <img src={eternalTowersImage} alt="Eternal Towers of Hell on Roblox" />
+          </a>
+          <figcaption><strong>Eternal Towers of Hell</strong><span>By ObrenTube</span></figcaption>
+        </figure>
+        <figure className="favorite-game">
+          <a href="https://www.roblox.com/games/1537690962/Bee-Swarm-Simulator" target="_blank" rel="noopener noreferrer">
+            <img src={beeSwarmImage} alt="Bee Swarm Simulator on Roblox" />
+          </a>
+          <figcaption><strong>Bee Swarm Simulator</strong><span>By Onett</span></figcaption>
+        </figure>
+      </div>
     </section>
   </main>
 }

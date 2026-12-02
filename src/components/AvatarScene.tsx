@@ -3,13 +3,13 @@ import * as THREE from 'three'
 import { OBJLoader } from 'three/addons/loaders/OBJLoader.js'
 import { MTLLoader } from 'three/addons/loaders/MTLLoader.js'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
-import modelUrl from '../../About Me 1.obj?url'
-import materialUrl from "../../About Me 1.mtl?url";
-import bodyUrl from '../../AboutMe1_diff.png?url'
-import texture1 from '../../Handle1_diff.png?url'
-import texture2 from '../../Handle2_diff.png?url'
-import texture3 from '../../Handle3_diff.png?url'
-import texture4 from '../../Handle4_diff.png?url'
+import modelUrl from '../../About Me 1/About Me 1.obj?url'
+import materialUrl from '../../About Me 1/About Me 1.mtl?url'
+import bodyUrl from '../../About Me 1/AboutMe11_diff.png?url'
+import texture1 from '../../About Me 1/Handle1_diff.png?url'
+import texture2 from '../../About Me 1/Handle2_diff.png?url'
+import texture3 from '../../About Me 1/Handle3_diff.png?url'
+import texture4 from '../../About Me 1/Handle4_diff.png?url'
 
 export default function AvatarScene() {
   const container = useRef<HTMLDivElement>(null)
@@ -60,7 +60,7 @@ export default function AvatarScene() {
     const observer = new ResizeObserver(fit)
     observer.observe(host)
     fit()
-    const textures: Record<string, string> = { 'AboutMe1_diff.png': bodyUrl, 'Handle1_diff.png': texture1, 'Handle2_diff.png': texture2, 'Handle3_diff.png': texture3, 'Handle4_diff.png': texture4 }
+    const textures: Record<string, string> = { 'AboutMe1_diff.png': bodyUrl, 'AboutMe11_diff.png': bodyUrl, 'Handle1_diff.png': texture1, 'Handle2_diff.png': texture2, 'Handle3_diff.png': texture3, 'Handle4_diff.png': texture4 }
     const manager = new THREE.LoadingManager()
     manager.setURLModifier(url => textures[url.split('/').pop()!] ?? url)
     manager.onLoad = () => { if (!disposed) setStatus('') }

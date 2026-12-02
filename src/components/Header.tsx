@@ -34,7 +34,7 @@ export default function Header() {
       <Link to="/portfolio" activeProps={{ className: 'active' }}>PROJECTS</Link>
       <Link to="/resume" activeProps={{ className: 'active' }}>RESUME</Link>
       <Link to="/" className="home-logo" aria-label="Alex Sun home" activeOptions={{ exact: true }}>
-        <img src="/alex-sun-wordmark.png" alt="Alex Sun" width="1826" height="452" />
+        <img src="/alex-sun-wordmark.png" alt="Alex Sun" width="284" height="320" />
       </Link>
     </nav>
     <p className="header-visits wrap" aria-live="polite">

@@ -1,11 +1,8 @@
 import { createFileRoute } from '@tanstack/react-router'
-import { lazy, Suspense } from 'react'
-import Artwork from '../components/Artwork'
 import { profile } from '../content'
 import PixelIcon from '../components/PixelIcon'
 import { incrementHomepageVisits } from '../server/visits'
-
-const AvatarScene = lazy(() => import('../components/AvatarScene'))
+import homeHeroImage from '../../Homepage/Avatar/Name-pixelated.png?url'
 export const Route = createFileRoute('/')({
   loader: () => incrementHomepageVisits(),
   component: Home,
@@ -15,9 +12,8 @@ export const Route = createFileRoute('/')({
 function Home() {
   return <main id="main">
     <section className="home-hero wrap" aria-labelledby="home-title">
-      <Artwork className="hero-artwork" />
-      <div className="hero-avatar"><Suspense fallback={<p className="loading">Loading character...</p>}><AvatarScene /></Suspense></div>
-      <h1 id="home-title">ALEX SUN</h1>
+      <img className="home-hero-image" src={homeHeroImage} alt="Alex Sun beside his Roblox avatar" />
+      <h1 id="home-title" className="sr-only">Alex Sun</h1>
       <a className="scroll-cue" href="#socials" aria-label="Scroll to social links">↓</a>
     </section>
     <section id="socials" className="social-section wrap" aria-label="Find me online">

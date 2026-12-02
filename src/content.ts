@@ -1,5 +1,5 @@
-import firstArtworkUrl from '../About_Me_1.png?url'
-import secondArtworkUrl from '../About_Me_2.png?url'
+import firstArtworkUrl from '../About Me 1/About_Me_1.png?url'
+import secondArtworkUrl from '../About Me 2/About_Me_2.png?url'
 
 // Replace null values when the corresponding profile details and assets are ready.
 export const profile = {
@@ -8,7 +8,6 @@ export const profile = {
   resumeUrl: '/A.%20Sun.pdf' as string | null,
   artworkUrl: firstArtworkUrl,
   alternateArtworkUrl: secondArtworkUrl,
-  historyArtworkUrl: null as string | null,
   socials: [
     {
       name: "LinkedIn",
@@ -59,8 +58,8 @@ export const projects = [
     dateLabel: 'Nov 15, 2026',
     description: 'A math project exploring gaps between consecutive distinct perfect powers.',
     art: 'math-art',
-    imageUrl: null as string | null,
-    imageAlt: null as string | null,
+    imageUrl: '/perfect-power-gaps.png',
+    imageAlt: 'Equations describing a perfect power gap of 6: a to the b minus c to the d equals 6, with bases and exponents at least 2 and no perfect power between them',
     imageCaption: null as string | null,
     imageCaptionLink: null as string | null,
     imageCaptionUrl: null as string | null,

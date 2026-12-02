@@ -19,18 +19,17 @@ nav { display: flex; align-items: center; gap: 52px; min-height: 96px; }
 nav a { font-size: calc(30px * var(--font-scale)); line-height: 1; padding-block: 14px; }
 nav .active { text-decoration: underline; text-decoration-thickness: 3px; }
 .header-visits { margin-top: -12px; margin-bottom: 0; padding-bottom: 10px; color: #aaa6d1; font-size: calc(16px * var(--font-scale)); text-align: right; }
-.home-logo { position: relative; display: block; width: 230px; aspect-ratio: 1752 / 365; padding: 0; margin-left: auto; flex-shrink: 0; overflow: hidden; }
-.home-logo img { position: absolute; left: -2.74%; top: -13.97%; width: 104.23%; height: 123.84%; max-width: none; image-rendering: auto; }
+.home-logo { display: flex; align-items: center; justify-content: center; height: 64px; padding: 0; margin-left: auto; flex-shrink: 0; }
+.home-logo img { display: block; width: auto; height: 100%; max-width: none; image-rendering: pixelated; }
 .skip-link { position: fixed; top: -100px; left: 20px; background: #fff; color: #000; padding: 12px; z-index: 50; }
 .skip-link:focus { top: 12px; }
 h1,h2,h3,p { margin-top: 0; font-weight: 400; }
-.home-hero { position: relative; min-height: min(740px,calc(100svh - 96px)); display: grid; grid-template-columns: 0.95fr 1.05fr; align-items: center; gap: 80px; padding: 56px 0 100px; }
+.home-hero { position: relative; min-height: min(740px,calc(100svh - 96px)); display: flex; justify-content: center; align-items: center; padding: 24px 0 82px; }
 .oc-artwork { position: relative; aspect-ratio: 1; background: #11103d; display: grid; place-items: center; border: 4px solid #393366; color: #817ea2; overflow: hidden; }
 .oc-artwork::before { content: ""; position: absolute; inset: 16px; border: 1px dashed #4b466b; }
 .oc-mark { position: relative; width: 140px; height: 160px; display: grid; place-items: center; background: #1d1b57; border: 4px solid #49417f; clip-path: polygon(8% 0,92% 0,92% 8%,100% 8%,100% 92%,92% 92%,92% 100%,8% 100%,8% 92%,0 92%,0 8%,8% 8%); }
 .oc-mark span { font-size: calc(76px * var(--font-scale)); transform: rotate(-8deg); }
 .artwork-caption { position: absolute; bottom: 20px; left: 12px; right: 12px; text-align: center; font-size: calc(17px * var(--font-scale)); line-height: 1.2; color: #aaa6d1; }
-.hero-artwork { width: 100%; max-width: 480px; }
 .supplied-artwork { border: 0; background: transparent; }
 .supplied-artwork::before { display: none; }
 .supplied-artwork img { width: 100%; height: 100%; object-fit: contain; }
@@ -38,9 +37,7 @@ h1,h2,h3,p { margin-top: 0; font-weight: 400; }
 .project-screenshot { width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .project-image-caption { position: absolute; inset: auto 0 0; padding: 10px 14px; background: #030029df; color: #fff; font-size: calc(20px * var(--font-scale)); text-align: center; }
 .project-image-caption a { text-decoration: underline; text-underline-offset: 3px; }
-.history-supplied { width: 100%; object-fit: contain; }
-.hero-avatar { width: 100%; min-width: 0; }
-.home-hero h1 { position: absolute; z-index: 2; bottom: 66px; left: 22%; margin: 0; font-size: calc(136px * var(--font-scale)); color: #1717ff; text-shadow: 4px 4px #020020; line-height: 0.9; white-space: nowrap; pointer-events: none; }
+.home-hero-image { display: block; width: 100%; max-height: min(74svh,760px); object-fit: contain; image-rendering: pixelated; }
 .scroll-cue { position: absolute; bottom: 8px; left: calc(50% - 15px); font-size: calc(42px * var(--font-scale)); }
 .social-section { min-height: 570px; display: flex; flex-direction: column; justify-content: center; gap: 36px; padding: 70px 40px; }
 .social-row { display: flex; align-items: center; gap: 26px; font-size: calc(36px * var(--font-scale)); }
@@ -66,19 +63,15 @@ h1,h2,h3,p { margin-top: 0; font-weight: 400; }
 .reverse .oc-artwork { grid-column: 2; grid-row: 1; }
 .reverse .speech-panel { grid-column: 1; grid-row: 1; }
 .alternate .oc-mark { transform: rotate(8deg); color: #00c9fa; }
-.history-section { padding: 55px 0 100px; }
-.history-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; font-size: calc(24px * var(--font-scale)); margin-bottom: 25px; }
-.history-heading h2 { font-size: calc(32px * var(--font-scale)); margin: 0; }
-.history-artwork { position: relative; min-height: 350px; background: #0c0a39; border: 4px solid #393366; padding: 45px 25px 70px; }
-.avatar-years { display: flex; justify-content: space-around; align-items: end; gap: 12px; height: 100%; }
-.year-avatar { text-align: center; color: #a0a0bc; }
-.year-avatar small { font-size: calc(22px * var(--font-scale)); }
-.block-avatar { position: relative; width: 100px; height: 170px; margin: 0 auto 16px; }
-.block-avatar i { position: absolute; width: 40px; height: 40px; top: 0; left: 30px; background: #81819e; }
-.block-avatar b { position: absolute; width: 50px; height: 65px; top: 45px; left: 25px; background: var(--avatar-color); }
-.block-avatar span { position: absolute; width: 18px; height: 65px; top: 45px; left: 3px; background: var(--avatar-color); box-shadow: 76px 0 var(--avatar-color); }
-.block-avatar em { position: absolute; width: 22px; height: 55px; top: 115px; left: 25px; background: #73738d; box-shadow: 28px 0 #73738d; }
-.history-copy { max-width: 850px; margin: -16px auto 0; position: relative; text-align: center; }
+.roblox-section { padding: 55px 0 100px; }
+.roblox-statement { max-width: 850px; margin-inline: auto; text-align: center; }
+.favorite-games { padding-bottom: 100px; }
+.favorite-games h2 { color: #00c9fa; font-size: calc(32px * var(--font-scale)); margin-bottom: 28px; text-align: center; }
+.favorite-game-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 28px; }
+.favorite-game { margin: 0; }
+.favorite-game img { width: 100%; aspect-ratio: 16 / 9; border: 4px solid #393366; object-fit: cover; image-rendering: auto; }
+.favorite-game figcaption { display: grid; gap: 8px; padding: 14px 10px 16px; background: #000; color: #00c9fa; font-size: calc(19px * var(--font-scale)); text-align: center; }
+.favorite-game figcaption strong { color: inherit; }
 .projects-page { min-height: calc(100svh - 210px); padding-top: 70px; padding-bottom: 100px; }
 .project-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 90px; }
 .project-placeholder { position: relative; aspect-ratio: 1.57; background: #10103f; border: 4px solid #3e3870; display: grid; place-items: center; overflow: hidden; margin-bottom: 20px; }
@@ -105,18 +98,17 @@ footer span:nth-child(2) { margin-left: auto; }
 footer a { margin-left: 15px; }
 .loading { text-align: center; padding: 100px 20px; font-size: calc(24px * var(--font-scale)); }
 @media(min-width:1600px) { .home-hero { min-height: 760px; } }
-@media(max-width:950px) { nav { gap: 32px; } .home-hero { gap: 25px; } .home-hero h1 { font-size: calc(108px * var(--font-scale)); left: 16%; } .speech-panel { font-size: calc(30px * var(--font-scale)); padding: 25px; } .bio-section { gap: 30px; min-height: 540px; } .project-grid { gap: 40px; } }
+@media(max-width:950px) { nav { gap: 32px; } .speech-panel { font-size: calc(30px * var(--font-scale)); padding: 25px; } .bio-section { gap: 30px; min-height: 540px; } .project-grid { gap: 40px; } .favorite-game-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media(max-width:640px) {
  .wrap { width: calc(100% - 32px); }
  nav { justify-content: flex-start; gap: 14px; min-height: 74px; }
  nav a { font-size: calc(21px * var(--font-scale)); white-space: nowrap; }
- nav .home-logo { width: 110px; padding: 0; }
+ nav .home-logo { height: 48px; width: auto; padding: 0; }
  html { scroll-padding-top: 80px; }
- .home-hero { min-height: 550px; padding-top: 28px; padding-bottom: 95px; gap: 14px; align-content: start; grid-template-columns: 1fr 1fr; }
- .hero-artwork { align-self: center; }
+ .home-hero { min-height: 550px; padding-top: 28px; padding-bottom: 80px; }
+ .home-hero-image { max-height: 68svh; }
  .oc-mark { width: 85px; height: 105px; } .oc-mark span { font-size: calc(55px * var(--font-scale)); }
  .artwork-caption { font-size: calc(12px * var(--font-scale)); bottom: 10px; }
- .home-hero h1 { font-size: calc(76px * var(--font-scale)); left: 0; right: 0; bottom: 80px; text-align: center; }
  .scroll-cue { bottom: 10px; }
  .social-section { min-height: 480px; padding: 45px 12px; gap: 30px; }
  .social-row { font-size: calc(30px * var(--font-scale)); gap: 20px; }
@@ -125,13 +117,8 @@ footer a { margin-left: 15px; }
  .bio-section .oc-artwork { width: min(300px,100%); }
  .speech-panel { font-size: calc(30px * var(--font-scale)); padding: 24px; width: 100%; }
  .reverse .speech-panel { order: -1; }
- .history-heading { align-items: start; font-size: calc(18px * var(--font-scale)); }
- .history-heading h2 { font-size: calc(25px * var(--font-scale)); }
- .history-artwork { min-height: 250px; padding: 30px 6px 55px; }
- .block-avatar { transform: scale(0.5); transform-origin: bottom left; width: 50px; height: 170px; margin-top: -75px; margin-bottom: 8px; }
- .avatar-years { gap: 0; } .year-avatar small { font-size: calc(16px * var(--font-scale)); }
- .history-copy { margin-top: 16px; }
  .project-grid { grid-template-columns: 1fr; gap: 55px; }
+ .favorite-game-grid { grid-template-columns: 1fr; gap: 32px; }
  .projects-page { padding-top: 35px; }
  .project h2 { font-size: calc(27px * var(--font-scale)); } .project-description { font-size: calc(24px * var(--font-scale)); margin-top: 20px; }
  .project-placeholder { aspect-ratio: 1.5; }
@@ -139,5 +126,5 @@ footer a { margin-left: 15px; }
  .resume-page h1 { font-size: calc(30px * var(--font-scale)); } .resume-empty { min-height: 470px; }
  footer { font-size: calc(15px * var(--font-scale)); gap: 16px; } footer span:nth-child(2) { margin-left: 0; } footer a { margin-left: 0; }
 }
-@media(max-width:360px) { nav { gap: 10px; } nav a { font-size: calc(18px * var(--font-scale)); } nav .home-logo { width: 92px; } .home-hero h1 { font-size: calc(65px * var(--font-scale)); } .speech-panel { font-size: calc(27px * var(--font-scale)); } }
+@media(max-width:360px) { nav { gap: 10px; } nav a { font-size: calc(18px * var(--font-scale)); } nav .home-logo { height: 40px; width: auto; } .speech-panel { font-size: calc(27px * var(--font-scale)); } }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

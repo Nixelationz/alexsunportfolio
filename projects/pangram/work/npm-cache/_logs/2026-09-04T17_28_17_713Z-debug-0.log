@@ -1,0 +1,108 @@
+0 verbose cli /opt/homebrew/Cellar/node/26.0.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an/.npmrc
+5 silly config load:file:/Users/purplium111/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm create @openai/sites@0.3.0 PangramMaker --yes --add-ons shadcn --install
+8 verbose argv "create" "--yes" "--cache" "./work/npm-cache" "@openai/sites@0.3.0" "PangramMaker" "--" "--yes" "--add-ons" "shadcn" "--install"
+9 verbose logfile logs-max:10 dir:/Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an/work/npm-cache/_logs/2026-09-04T17_28_17_713Z-
+10 verbose logfile /Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an/work/npm-cache/_logs/2026-09-04T17_28_17_713Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2248146944 maxSize:562036736 maxEntrySize:281018368
+13 http fetch GET 200 https://registry.npmjs.org/@openai%2fcreate-sites 133ms (cache miss)
+14 silly packumentCache heap:2248146944 maxSize:562036736 maxEntrySize:281018368
+15 silly idealTree buildDeps
+16 silly fetch manifest @openai/create-sites@0.3.0
+17 silly packumentCache full:https://registry.npmjs.org/@openai%2fcreate-sites cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/@openai%2fcreate-sites 43ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/@openai%2fcreate-sites set size:undefined disposed:false
+20 silly placeDep ROOT @openai/create-sites@0.3.0 OK for:  want: 0.3.0
+21 silly fetch manifest @clack/prompts@1.7.0
+22 silly packumentCache full:https://registry.npmjs.org/@clack%2fprompts cache-miss
+23 silly fetch manifest commander@14.0.3
+24 silly packumentCache full:https://registry.npmjs.org/commander cache-miss
+25 silly fetch manifest tinyexec@1.2.2
+26 silly packumentCache full:https://registry.npmjs.org/tinyexec cache-miss
+27 http fetch GET 200 https://registry.npmjs.org/@clack%2fprompts 43ms (cache miss)
+28 silly packumentCache full:https://registry.npmjs.org/@clack%2fprompts set size:undefined disposed:false
+29 http fetch GET 200 https://registry.npmjs.org/tinyexec 54ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/tinyexec set size:undefined disposed:false
+31 http fetch GET 200 https://registry.npmjs.org/commander 97ms (cache revalidated)
+32 silly packumentCache full:https://registry.npmjs.org/commander set size:353104 disposed:false
+33 silly placeDep ROOT @clack/prompts@1.7.0 OK for: @openai/create-sites@0.3.0 want: 1.7.0
+34 silly placeDep ROOT commander@14.0.3 OK for: @openai/create-sites@0.3.0 want: 14.0.3
+35 silly placeDep ROOT tinyexec@1.2.2 OK for: @openai/create-sites@0.3.0 want: 1.2.2
+36 silly fetch manifest fast-string-width@^3.0.2
+37 silly packumentCache full:https://registry.npmjs.org/fast-string-width cache-miss
+38 silly fetch manifest fast-wrap-ansi@^0.2.0
+39 silly packumentCache full:https://registry.npmjs.org/fast-wrap-ansi cache-miss
+40 silly fetch manifest sisteransi@^1.0.5
+41 silly packumentCache full:https://registry.npmjs.org/sisteransi cache-miss
+42 silly fetch manifest @clack/core@1.4.3
+43 silly packumentCache full:https://registry.npmjs.org/@clack%2fcore cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/sisteransi 30ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/sisteransi set size:undefined disposed:false
+46 http fetch GET 200 https://registry.npmjs.org/fast-wrap-ansi 35ms (cache miss)
+47 silly packumentCache full:https://registry.npmjs.org/fast-wrap-ansi set size:undefined disposed:false
+48 http fetch GET 200 https://registry.npmjs.org/fast-string-width 36ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/fast-string-width set size:undefined disposed:false
+50 http fetch GET 200 https://registry.npmjs.org/@clack%2fcore 82ms (cache miss)
+51 silly packumentCache full:https://registry.npmjs.org/@clack%2fcore set size:undefined disposed:false
+52 silly placeDep ROOT @clack/core@1.4.3 OK for: @clack/prompts@1.7.0 want: 1.4.3
+53 silly placeDep ROOT fast-string-width@3.0.2 OK for: @clack/prompts@1.7.0 want: ^3.0.2
+54 silly placeDep ROOT fast-wrap-ansi@0.2.2 OK for: @clack/prompts@1.7.0 want: ^0.2.0
+55 silly placeDep ROOT sisteransi@1.0.5 OK for: @clack/prompts@1.7.0 want: ^1.0.5
+56 silly fetch manifest fast-string-truncated-width@^3.0.2
+57 silly packumentCache full:https://registry.npmjs.org/fast-string-truncated-width cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/fast-string-truncated-width 28ms (cache miss)
+59 silly packumentCache full:https://registry.npmjs.org/fast-string-truncated-width set size:undefined disposed:false
+60 silly placeDep ROOT fast-string-truncated-width@3.0.3 OK for: fast-string-width@3.0.2 want: ^3.0.2
+61 silly reify moves {}
+62 silly audit bulk request {
+62 silly audit   '@openai/create-sites': [ '0.3.0' ],
+62 silly audit   '@clack/prompts': [ '1.7.0' ],
+62 silly audit   commander: [ '14.0.3' ],
+62 silly audit   tinyexec: [ '1.2.2' ],
+62 silly audit   '@clack/core': [ '1.4.3' ],
+62 silly audit   'fast-string-width': [ '3.0.2' ],
+62 silly audit   'fast-wrap-ansi': [ '0.2.2' ],
+62 silly audit   sisteransi: [ '1.0.5' ],
+62 silly audit   'fast-string-truncated-width': [ '3.0.3' ]
+62 silly audit }
+63 http cache fast-string-truncated-width@https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz 0ms (cache hit)
+64 http cache sisteransi@https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz 0ms (cache hit)
+65 http cache fast-wrap-ansi@https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.2.tgz 0ms (cache hit)
+66 http cache @clack/core@https://registry.npmjs.org/@clack/core/-/core-1.4.3.tgz 0ms (cache hit)
+67 http cache fast-string-width@https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz 0ms (cache hit)
+68 http cache tinyexec@https://registry.npmjs.org/tinyexec/-/tinyexec-1.2.2.tgz 0ms (cache hit)
+69 silly tarball no local data for fast-string-truncated-width@https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz. Extracting by manifest.
+70 silly tarball no local data for sisteransi@https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz. Extracting by manifest.
+71 http cache commander@https://registry.npmjs.org/commander/-/commander-14.0.3.tgz 0ms (cache hit)
+72 silly tarball no local data for fast-wrap-ansi@https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.2.tgz. Extracting by manifest.
+73 silly tarball no local data for @clack/core@https://registry.npmjs.org/@clack/core/-/core-1.4.3.tgz. Extracting by manifest.
+74 http cache @clack/prompts@https://registry.npmjs.org/@clack/prompts/-/prompts-1.7.0.tgz 0ms (cache hit)
+75 silly tarball no local data for fast-string-width@https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz. Extracting by manifest.
+76 http cache @openai/create-sites@https://registry.npmjs.org/@openai/create-sites/-/create-sites-0.3.0.tgz 0ms (cache hit)
+77 silly tarball no local data for tinyexec@https://registry.npmjs.org/tinyexec/-/tinyexec-1.2.2.tgz. Extracting by manifest.
+78 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-14.0.3.tgz. Extracting by manifest.
+79 silly tarball no local data for @clack/prompts@https://registry.npmjs.org/@clack/prompts/-/prompts-1.7.0.tgz. Extracting by manifest.
+80 silly tarball no local data for @openai/create-sites@https://registry.npmjs.org/@openai/create-sites/-/create-sites-0.3.0.tgz. Extracting by manifest.
+81 http fetch GET 200 https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz 46ms (cache miss)
+82 http fetch GET 200 https://registry.npmjs.org/fast-string-truncated-width/-/fast-string-truncated-width-3.0.3.tgz 47ms (cache miss)
+83 http fetch GET 200 https://registry.npmjs.org/fast-wrap-ansi/-/fast-wrap-ansi-0.2.2.tgz 46ms (cache miss)
+84 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 58ms
+85 silly audit report {}
+86 http fetch GET 200 https://registry.npmjs.org/tinyexec/-/tinyexec-1.2.2.tgz 75ms (cache miss)
+87 http fetch GET 200 https://registry.npmjs.org/fast-string-width/-/fast-string-width-3.0.2.tgz 75ms (cache miss)
+88 http fetch GET 200 https://registry.npmjs.org/@clack/prompts/-/prompts-1.7.0.tgz 82ms (cache miss)
+89 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-14.0.3.tgz 99ms (cache miss)
+90 http fetch GET 200 https://registry.npmjs.org/@clack/core/-/core-1.4.3.tgz 127ms (cache miss)
+91 http fetch GET 200 https://registry.npmjs.org/@openai/create-sites/-/create-sites-0.3.0.tgz 146ms (cache miss)
+92 verbose cwd /Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an
+93 verbose os Darwin 25.5.0
+94 verbose node v26.0.0
+95 verbose npm  v11.12.1
+96 verbose exit 0
+97 info ok

@@ -1,0 +1,5 @@
+{
+  "main": "src/pangrammaker.js",
+  "output": "work/pangrammaker.blob",
+  "disableExperimentalSEAWarning": true
+}

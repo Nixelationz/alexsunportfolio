@@ -1,0 +1,11 @@
+#!/bin/sh
+
+APP_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+SCRIPT_PATH="$APP_DIR/Resources/pangrammaker.js"
+
+osascript <<APPLESCRIPT
+tell application "Terminal"
+  activate
+  do script "clear; node " & quoted form of "$SCRIPT_PATH"
+end tell
+APPLESCRIPT

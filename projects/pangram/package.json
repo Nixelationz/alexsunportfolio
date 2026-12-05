@@ -1,0 +1,14 @@
+{
+  "name": "pangram-maker-not-ai-detector",
+  "version": "1.0.0",
+  "description": "PANGRAM MAKER (Not the AI Detector)",
+  "bin": "src/pangrammaker.js",
+  "scripts": {
+    "start": "node src/pangrammaker.js",
+    "build:blob": "node --experimental-sea-config sea-config.json",
+    "build:win": "npm run build:blob && mkdir -p work outputs && curl -L --fail -o work/node-win.zip https://nodejs.org/dist/v26.0.0/node-v26.0.0-win-x64.zip && unzip -p work/node-win.zip node-v26.0.0-win-x64/node.exe > outputs/pangrammaker.exe && postject outputs/pangrammaker.exe NODE_SEA_BLOB work/pangrammaker.blob --sentinel-fuse NODE_SEA_FUSE_fce680ab2cc467b6e072b8b5df1996b2 --overwrite"
+  },
+  "devDependencies": {
+    "postject": "^1.0.0-alpha.6"
+  }
+}

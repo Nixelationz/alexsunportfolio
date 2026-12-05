@@ -1,0 +1,19 @@
+0 verbose cli /opt/homebrew/Cellar/node/26.0.0/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.12.1
+2 info using node@v26.0.0
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an/.npmrc
+5 silly config load:file:/Users/purplium111/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm view postject version
+8 verbose argv "view" "postject" "version" "--cache" "./work/npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an/work/npm-cache/_logs/2026-09-04T17_05_56_491Z-
+10 verbose logfile /Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an/work/npm-cache/_logs/2026-09-04T17_05_56_491Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET 200 https://registry.npmjs.org/postject 1604ms (cache revalidated)
+13 verbose cwd /Users/purplium111/Documents/Codex/2026-09-04/referenced-chatgpt-conversation-this-is-an
+14 verbose os Darwin 25.5.0
+15 verbose node v26.0.0
+16 verbose npm  v11.12.1
+17 verbose exit 0
+18 info ok
